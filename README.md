@@ -4,6 +4,8 @@ Desktop lyrics timing and subtitle editor for TTML, LRC, and SRT workflows on Wi
 
 Repository: https://github.com/killayanightray/LyricsCraft/
 
+Current Build Version: 0.1.0 (pre-1.0 development build while UI and features are being iterated)
+
 Features
 
 Audio Playback & Metadata: Supports .mp3, .flac, and .wav files (decoding compressed formats via ffmpeg.exe and streaming PCM audio through Windows waveOut), reads embedded track title and artist tags when available, and keeps fields editable manually.
